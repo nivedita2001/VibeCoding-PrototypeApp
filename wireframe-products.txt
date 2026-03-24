@@ -1,0 +1,16 @@
+Products Page
+
++-----------------------------+---------------------------------------------+
+| [Nav Bar]                   |  Products                                  |
+|                             |  ----------------------------------------  |
+|                             |  🍎 Apple      $1.00/each   [Qty:__] [Add] |
+|                             |  🍌 Banana     $0.50/each   [Qty:__] [Add] |
+|                             |  🍊 Orange     $0.80/each   [Qty:__] [Add] |
+|                             |  🍇 Grape      $2.00/lb     [Qty:__] [Add] |
+|                             |  🍉 Watermelon $4.00/each   [Qty:__] [Add] |
+|                             |  🍋 Lemon      $0.60/each   [Qty:__] [Add] |
+|                             |  🍓 Strawberry $3.00/lb     [Qty:__] [Add] |
+|                             |  🍍 Pineapple  $2.50/each   [Qty:__] [Add] |
+|                             |  🍑 Peach      $1.20/each   [Qty:__] [Add] |
+|                             |  🍒 Cherry     $3.50/lb     [Qty:__] [Add] |
++-----------------------------+---------------------------------------------+

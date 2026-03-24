@@ -1,0 +1,11 @@
+Product Details Page
+
++-----------------------------+-------------------------------+
+| [Nav Bar]                   |  Product Details              |
+|                             |  --------------------------  |
+|                             |  🍎 Apple                    |
+|                             |  Description: Crisp and sweet|
+|                             |  Price: $1.00/each           |
+|                             |  [Qty:__] [Add to Cart]      |
+|                             |  [Back to Products]          |
++-----------------------------+-------------------------------+
