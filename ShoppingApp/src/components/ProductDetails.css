@@ -1,0 +1,52 @@
+.details-page {
+  max-width: 400px;
+  margin: 0 auto;
+}
+.details-card {
+  background: #f0f4fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 8px #0001;
+}
+.emoji {
+  font-size: 2.5rem;
+}
+.name {
+  font-weight: bold;
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+}
+.desc {
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+.price {
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+.qty-input {
+  width: 48px;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+button {
+  background: #222b45;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  margin: 0.2rem;
+}
+button:hover {
+  background: #33415c;
+}
+.back-btn {
+  background: #aaa;
+}
+.back-btn:hover {
+  background: #888;
+}

@@ -1,0 +1,66 @@
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 220px;
+  background: #222b45;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  min-width: 60px;
+  transition: width 0.3s cubic-bezier(0.4,0,0.2,1);
+  z-index: 1000;
+}
+
+.nav-bar.collapsed {
+  width: 48px;
+  transition: width 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+@media (max-width: 600px) {
+  .nav-bar {
+    width: 48px;
+    min-width: 48px;
+  }
+}
+
+.nav-bar button {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.2rem;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+/* Emoji in nav bar */
+.nav-emoji {
+  font-size: 1.5rem;
+  display: inline-block;
+  width: 2em;
+  text-align: center;
+}
+.nav-bar.collapsed .nav-emoji.centered {
+  margin: 0 auto;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+.nav-label {
+  font-size: 1.1rem;
+}
+
+.nav-bar button.active {
+  background: #4256a6;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #0002;
+}
+.nav-bar button:hover {
+  background: #33415c;
+}
